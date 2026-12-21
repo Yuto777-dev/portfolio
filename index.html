@@ -10,11 +10,11 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#FAFAF8}
-@font-face{font-family:"YK Kana";src:url(fonts/kana-100.woff2) format("woff2");font-weight:100;unicode-range:U+3000-30FF,U+FF01-FF5E;size-adjust:94%}
-@font-face{font-family:"YK Kana";src:url(fonts/kana-200.woff2) format("woff2");font-weight:200;unicode-range:U+3000-30FF,U+FF01-FF5E;size-adjust:94%}
-@font-face{font-family:"YK Kana";src:url(fonts/kana-300.woff2) format("woff2");font-weight:300;unicode-range:U+3000-30FF,U+FF01-FF5E;size-adjust:94%}
-@font-face{font-family:"YK Kana";src:url(fonts/kana-400.woff2) format("woff2");font-weight:400 900;unicode-range:U+3000-30FF,U+FF01-FF5E;size-adjust:94%}
-@font-face{font-family:"YK Kanji";src:url(fonts/kanji.woff2) format("woff2");font-weight:100 900;unicode-range:U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF}
+@font-face{font-family:"YK Kana";src:url(kana-100.woff2) format("woff2");font-weight:100;unicode-range:U+3000-30FF,U+FF01-FF5E;size-adjust:94%}
+@font-face{font-family:"YK Kana";src:url(kana-200.woff2) format("woff2");font-weight:200;unicode-range:U+3000-30FF,U+FF01-FF5E;size-adjust:94%}
+@font-face{font-family:"YK Kana";src:url(kana-300.woff2) format("woff2");font-weight:300;unicode-range:U+3000-30FF,U+FF01-FF5E;size-adjust:94%}
+@font-face{font-family:"YK Kana";src:url(kana-400.woff2) format("woff2");font-weight:400 900;unicode-range:U+3000-30FF,U+FF01-FF5E;size-adjust:94%}
+@font-face{font-family:"YK Kanji";src:url(kanji.woff2) format("woff2");font-weight:100 900;unicode-range:U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF}
 .mix{font-family:"YK Kana","YK Kanji","IBM Plex Sans JP",sans-serif;font-feature-settings:"palt"}
 a{color:#14182B;text-decoration:none}a:hover{color:#1F45C9}
 .jp{font-feature-settings:"palt";word-break:auto-phrase;text-wrap:pretty}
@@ -55,7 +55,7 @@ a{color:#14182B;text-decoration:none}a:hover{color:#1F45C9}
 <!-- hero -->
 <section id="top" style="padding: 0 0 72px">
 <div id="hdr" style="position: relative; overflow: hidden; margin: 0 -40px; padding: 0 40px; border-radius: 4px">
-<img src="img/hero.webp" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%">
+<img src="hero.webp" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%">
 <div style="position: absolute; inset: 0; background: rgba(30, 34, 46, 0.5)"></div>
 <header style="position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 32px 0">
 <a href="#top" style="font-weight: 600; font-size: 17px; letter-spacing: 0.01em">Yuto Kato</a>
@@ -70,17 +70,17 @@ a{color:#14182B;text-decoration:none}a:hover{color:#1F45C9}
 </section>
 </div>
 
-<div class="ph up band" style="max-width: 1240px; margin: 0 auto; height: 756px; padding: 0 0; width: 1240px"><img src="img/cat.webp" alt="飼い猫"></div>
+<div class="ph up band" style="max-width: 1240px; margin: 0 auto; height: 756px; padding: 0 0; width: 1240px"><img src="cat.webp" alt="飼い猫"></div>
 <div class="wrap" style="max-width: 1160px; margin: 0 auto; padding: 12px 40px 0; display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8A90A0"><span>家で飼っているにゃんこ</span><span>Photo by Yuto Kato</span></div>
 
 <div class="wrap" style="max-width: 1160px; margin: 0 auto; padding: 0 40px">
 
 <!-- about -->
 <section id="about" class="up sec" style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px 80px; padding: 160px 0 0">
-<div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 24px"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #1F45C9">01 — About</p><div class="ph" style="width: 200px; aspect-ratio: 3 / 4; border-radius: 4px"><img src="img/about.webp" alt="Ninja 25Rに乗る自分" style="object-position: 50% 50%"></div></div>
+<div style="flex: 0 0 200px; display: flex; flex-direction: column; gap: 24px"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #1F45C9">01 — About</p><div class="ph" style="width: 200px; aspect-ratio: 3 / 4; border-radius: 4px"><img src="about.webp" alt="Ninja 25Rに乗る自分" style="object-position: 50% 50%"></div></div>
 <div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 36px">
-<div><p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; color: #1F45C9">こだわり</p><p class="jp" style="margin: 0; font-size: 16px; line-height: 1.9; color: #3A4052">理解できるまでは手打ち、理解したらAIで加速。説明できないコードは、セキュリティ的にも危ないから。</p></div>
+<div><p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; color: #1F45C9">こだわり</p><p class="jp" style="margin: 0; font-size: 16px; line-height: 1.9; color: #3A4052">理解できるまでは手打ちそして説明できるコード作りを心がけてます！</p></div>
 <div><p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; color: #1F45C9">これから</p><p class="jp" style="margin: 0; font-size: 16px; line-height: 1.9; color: #3A4052">バックエンドを軸に、フルスタックを目指す。個人開発のクオリティも上げていく。</p></div>
 </div>
 <dl style="margin: 0; border-top: 1px solid #E3E5EA; font-size: 15px">
@@ -94,7 +94,7 @@ a{color:#14182B;text-decoration:none}a:hover{color:#1F45C9}
 
 <!-- timeline -->
 <section class="up sec" style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px 80px; padding: 112px 0 0">
-<div class="side" style="flex: 0 0 300px; display: flex; flex-direction: column; gap: 20px"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #1F45C9">02 — Timeline</p><figure style="margin: 0"><div style="aspect-ratio: 2 / 3; overflow: hidden; border-radius: 4px"><img src="img/waterfall.webp" alt="白糸の滝" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">Waterfall</figcaption></figure></div>
+<div class="side" style="flex: 0 0 300px; display: flex; flex-direction: column; gap: 20px"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #1F45C9">02 — Timeline</p><figure style="margin: 0"><div style="aspect-ratio: 2 / 3; overflow: hidden; border-radius: 4px"><img src="waterfall.webp" alt="白糸の滝" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">Waterfall</figcaption></figure></div>
 <ol style="flex: 1 1 560px; min-width: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid #E3E5EA">
 <li style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 26px 0; border-bottom: 1px solid #E3E5EA"><span style="flex: 0 0 140px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8A90A0; padding-top: 4px; line-height: 1.7"><span style="color: #3A4052">2022 – 2025</span><br>High School</span><span style="flex: 1 1 300px"><b class="mix" style="font-weight: 400; font-size: 21px">北見商業高校 情報処理科</b><br><span style="font-size: 15px; color: #5B6275; line-height: 1.9">情報系への興味から進学。</span></span></li>
 <li style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 26px 0; border-bottom: 1px solid #E3E5EA"><span style="flex: 0 0 140px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8A90A0; padding-top: 4px; line-height: 1.7"><span style="color: #3A4052">2025</span><br>Univ. 1st</span><span style="flex: 1 1 300px"><b class="mix" style="font-weight: 400; font-size: 21px">北見工業大学へ。基本情報技術者試験 合格</b><br><span style="font-size: 15px; color: #5B6275; line-height: 1.9"></span></span></li>
@@ -109,7 +109,7 @@ a{color:#14182B;text-decoration:none}a:hover{color:#1F45C9}
 <p style="flex: 1 1 560px; margin: 0; font-size: 15px; color: #8A90A0">Selected project</p>
 </div>
 <a class="card" href="https://github.com/Yuto777-dev/music-letter" style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center; background: #FFFFFF; border: 1px solid #E3E5EA; border-radius: 6px; padding: 40px">
-<div class="shotwrap"><div class="shotin"><input type="radio" name="shot" id="s1" class="sr" checked=""><input type="radio" name="shot" id="s2" class="sr"><input type="radio" name="shot" id="s3" class="sr"><div class="shotview"><div class="shottrack"><figure style="margin: 0; width: 172px"><div style="background: #14182B; border-radius: 30px; padding: 8px"><div style="position: relative; aspect-ratio: 9 / 19.5; border-radius: 23px; overflow: hidden; background: #FFFFFF"><img src="img/ml-home.webp" alt="MusicLetter ホーム" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div></div><figcaption style="margin-top: 12px; text-align: center; font-size: 12px; color: #8A90A0">ホーム</figcaption></figure><figure style="margin: 0; width: 172px"><div style="background: #14182B; border-radius: 30px; padding: 8px"><div style="position: relative; aspect-ratio: 9 / 19.5; border-radius: 23px; overflow: hidden; background: #FFFFFF"><img src="img/ml-list.webp" alt="MusicLetter 音楽リスト" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div></div><figcaption style="margin-top: 12px; text-align: center; font-size: 12px; color: #8A90A0">音楽リスト</figcaption></figure><figure style="margin: 0; width: 172px"><div style="background: #14182B; border-radius: 30px; padding: 8px"><div style="position: relative; aspect-ratio: 9 / 19.5; border-radius: 23px; overflow: hidden; background: #FFFFFF"><img src="img/ml-compose.webp" alt="MusicLetter 今日の一曲" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div></div><figcaption style="margin-top: 12px; text-align: center; font-size: 12px; color: #8A90A0">今日の一曲</figcaption></figure></div></div><div class="navs"><label for="s2" class="nv n1">›</label><label for="s1" class="nv p2">‹</label><label for="s3" class="nv n2">›</label><label for="s2" class="nv p3">‹</label></div></div></div>
+<div class="shotwrap"><div class="shotin"><input type="radio" name="shot" id="s1" class="sr" checked=""><input type="radio" name="shot" id="s2" class="sr"><input type="radio" name="shot" id="s3" class="sr"><div class="shotview"><div class="shottrack"><figure style="margin: 0; width: 172px"><div style="background: #14182B; border-radius: 30px; padding: 8px"><div style="position: relative; aspect-ratio: 9 / 19.5; border-radius: 23px; overflow: hidden; background: #FFFFFF"><img src="ml-home.webp" alt="MusicLetter ホーム" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div></div><figcaption style="margin-top: 12px; text-align: center; font-size: 12px; color: #8A90A0">ホーム</figcaption></figure><figure style="margin: 0; width: 172px"><div style="background: #14182B; border-radius: 30px; padding: 8px"><div style="position: relative; aspect-ratio: 9 / 19.5; border-radius: 23px; overflow: hidden; background: #FFFFFF"><img src="ml-list.webp" alt="MusicLetter 音楽リスト" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div></div><figcaption style="margin-top: 12px; text-align: center; font-size: 12px; color: #8A90A0">音楽リスト</figcaption></figure><figure style="margin: 0; width: 172px"><div style="background: #14182B; border-radius: 30px; padding: 8px"><div style="position: relative; aspect-ratio: 9 / 19.5; border-radius: 23px; overflow: hidden; background: #FFFFFF"><img src="ml-compose.webp" alt="MusicLetter 今日の一曲" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div></div><figcaption style="margin-top: 12px; text-align: center; font-size: 12px; color: #8A90A0">今日の一曲</figcaption></figure></div></div><div class="navs"><label for="s2" class="nv n1">›</label><label for="s1" class="nv p2">‹</label><label for="s3" class="nv n2">›</label><label for="s2" class="nv p3">‹</label></div></div></div>
 <div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8A90A0">2026 — Personal project</p>
 <h2 style="margin: 0; font-weight: 500; font-size: 40px; letter-spacing: -0.02em">MusicLetter</h2>
@@ -136,16 +136,16 @@ a{color:#14182B;text-decoration:none}a:hover{color:#1F45C9}
 <p class="jp mix lead" style="flex: 1 1 560px; margin: 0; font-size: 24px; font-weight: 400; line-height: 1.75">ツーリングと、写真を撮りに旅へ。</p>
 </div>
 <div class="agrid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px">
-<figure style="margin: 0"><div class="ph" style="aspect-ratio: 4 / 5; border-radius: 4px"><img src="img/touring.webp" alt="夜のツーリング"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">Night touring</figcaption></figure>
-<figure style="margin: 0"><div class="ph" style="aspect-ratio: 4 / 5; border-radius: 4px"><img src="img/jellyfish.webp" alt="クラゲ"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">AOAO</figcaption></figure>
-<figure style="margin: 0"><div class="ph" style="aspect-ratio: 4 / 5; border-radius: 4px"><img src="img/lizard.webp" alt="トカゲ"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">友達の家にいたとかげ</figcaption></figure>
-<figure style="margin: 0"><div class="ph" style="aspect-ratio: 4 / 5; border-radius: 4px"><img src="img/lighthouse.webp" alt="灯台"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">灯台</figcaption></figure>
+<figure style="margin: 0"><div class="ph" style="aspect-ratio: 4 / 5; border-radius: 4px"><img src="touring.webp" alt="夜のツーリング"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">Night touring</figcaption></figure>
+<figure style="margin: 0"><div class="ph" style="aspect-ratio: 4 / 5; border-radius: 4px"><img src="jellyfish.webp" alt="クラゲ"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">AOAO</figcaption></figure>
+<figure style="margin: 0"><div class="ph" style="aspect-ratio: 4 / 5; border-radius: 4px"><img src="lizard.webp" alt="トカゲ"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">友達の家にいたとかげ</figcaption></figure>
+<figure style="margin: 0"><div class="ph" style="aspect-ratio: 4 / 5; border-radius: 4px"><img src="lighthouse.webp" alt="灯台"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">灯台</figcaption></figure>
 </div>
 </section>
 
 <!-- skills -->
 <section class="up sec" style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px 80px; padding: 128px 0 0">
-<div class="side" style="flex: 0 0 300px; display: flex; flex-direction: column; gap: 20px"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #1F45C9">05 — Skills</p><figure style="margin: 0"><div style="aspect-ratio: 3 / 4; overflow: hidden; border-radius: 4px"><img src="img/bike.webp" alt="Ninja 25R" style="width: 100%; height: 100%; object-fit: cover"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">Ninja zx-25R</figcaption></figure></div>
+<div class="side" style="flex: 0 0 300px; display: flex; flex-direction: column; gap: 20px"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #1F45C9">05 — Skills</p><figure style="margin: 0"><div style="aspect-ratio: 3 / 4; overflow: hidden; border-radius: 4px"><img src="bike.webp" alt="Ninja 25R" style="width: 100%; height: 100%; object-fit: cover"></div><figcaption style="margin-top: 10px; font-size: 13px; color: #5B6275">Ninja zx-25R</figcaption></figure></div>
 <dl style="flex: 1 1 560px; min-width: 0; margin: 0; border-top: 1px solid #E3E5EA; font-size: 16px">
 <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 22px 0; border-bottom: 1px solid #E3E5EA"><dt style="flex: 0 0 140px; color: #8A90A0; font-size: 14px">Using</dt><dd style="margin: 0; line-height: 1.8">Python, FastAPI, Pydantic, SQLite, Git / GitHub, HTML / CSS</dd></div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 22px 0; border-bottom: 1px solid #E3E5EA"><dt style="flex: 0 0 140px; color: #8A90A0; font-size: 14px">Learning</dt><dd style="margin: 0; line-height: 1.8">Docker, Deploy, Frontend, Infra</dd></div>
@@ -156,7 +156,7 @@ a{color:#14182B;text-decoration:none}a:hover{color:#1F45C9}
 
 <!-- contact -->
 <section id="contact" class="up sec" style="position: relative; overflow: hidden; margin: 160px -40px 0; padding: 150px 40px 60px; border-radius: 4px; color: #FFFFFF">
-<img src="img/jellyfish-band.webp" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+<img src="jellyfish-band.webp" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
 <div style="position: absolute; inset: 0; background: rgba(30, 34, 46, 0.62)"></div>
 <div style="position: relative">
 <p style="margin: 0 0 28px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #FFC83D">06 — Contact</p>
